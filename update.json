@@ -1,6 +1,6 @@
 {
-    "version":  "2026.11.26-1833-b4ccb4b",
-    "url":  "https://github.com/umutsarinuman/PoERadar-releases/releases/download/v2026.11.26-1833-b4ccb4b/PoERadar-klein.zip",
-    "notes":  "Loot tracker in its own window (Menu \u003e Loot Tracker \u003e Own window, drag to another screen). Volatile cores hidden on the radar.",
-    "published":  "2026-11-26T17:33:11.3420914Z"
+    "version":  "2026.11.28-2351-82c6616",
+    "url":  "https://github.com/umutsarinuman/PoERadar-releases/releases/download/v2026.11.28-2351-82c6616/PoERadar-klein.zip",
+    "notes":  "Act route also to exits beside the walkable area; Wildwood juice trails and route; loot tracker books pickups before zone change",
+    "published":  "2026-11-28T22:51:27.7840627Z"
 }
