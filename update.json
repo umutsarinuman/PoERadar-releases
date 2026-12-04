@@ -1,6 +1,6 @@
 {
-    "version":  "2026.11.29-1251-6e6d094",
-    "url":  "https://github.com/umutsarinuman/PoERadar-releases/releases/download/v2026.11.29-1251-6e6d094/PoERadar-klein.zip",
-    "notes":  "Big drop show for currency (1 div+): icon, light rays, sound, stacking like TLI; main switch; fix for double popups after walking out of range",
-    "published":  "2026-11-29T11:51:48.8399935Z"
+    "version":  "2026.12.04-2042-02913b7",
+    "url":  "https://github.com/umutsarinuman/PoERadar-releases/releases/download/v2026.12.04-2042-02913b7/PoERadar-klein.zip",
+    "notes":  "Act-Route wieder wie vorher: Routen enden am Ausgang statt zu frueh / durch Waende",
+    "published":  "2026-12-04T19:43:06.3431408Z"
 }
